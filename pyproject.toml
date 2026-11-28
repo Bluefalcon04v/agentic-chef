@@ -7,11 +7,17 @@ authors = [
     { name = "Amit Sah", email = "amitsah04v@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "groq",
+    "langchain",
+    "langchain-community",
+    "langchain-core",
+    "langchain-groq>=1.2.1",
+    "langchain-ollama",
+    "langchain-openai",
+    "python-dotenv",
+    "tavily>=1.1.0",
+]
 
-[project.scripts]
-agentic-chef = "agentic_chef:main"
-
-[build-system]
-requires = ["uv_build>=0.12.18,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
